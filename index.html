@@ -819,6 +819,31 @@ input[type=number]{
 @media(max-width:940px){.recovery-shell{grid-template-columns:1fr}}
 @media(max-width:620px){.recovery-grid{grid-template-columns:1fr}}
 
+
+/* Salary / take-home pay calculator */
+.salary-panel{margin-top:22px;padding:22px}.salary-shell{display:grid;grid-template-columns:420px 1fr;gap:18px}.salary-summary{border:1px solid rgba(143,231,255,.16);border-radius:24px;padding:20px;background:radial-gradient(circle at 12% 20%,rgba(143,231,255,.12),transparent 34%),linear-gradient(180deg,rgba(255,255,255,.052),rgba(255,255,255,.022))}.salary-main{margin-top:16px;color:var(--green);font-size:clamp(34px,6vw,58px);font-weight:900;line-height:1;text-shadow:0 0 18px rgba(109,255,176,.30)}.salary-sub{margin-top:10px;color:var(--muted);font-size:14px;line-height:1.45}.salary-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}.salary-tile{border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:14px;background:rgba(255,255,255,.035)}.salary-tile span{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:1px;font-weight:800}.salary-tile b{display:block;margin-top:8px;color:white;font-size:22px}.salary-table-wrap{margin-top:18px;overflow:auto;border:1px solid rgba(143,231,255,.14);border-radius:18px;background:rgba(8,13,18,.42);max-height:420px}.salary-table{width:100%;border-collapse:collapse;min-width:760px}.salary-table th,.salary-table td{padding:11px 12px;border-bottom:1px solid rgba(255,255,255,.06);text-align:right;white-space:nowrap}.salary-table th:first-child,.salary-table td:first-child{text-align:left}.salary-table th{position:sticky;top:0;background:rgba(8,13,18,.94);color:var(--blue);font-size:12px;text-transform:uppercase;letter-spacing:1px;z-index:2}.salary-table td{color:var(--muted);font-size:13px}.salary-note{margin-top:14px;padding:12px 14px;border-left:3px solid var(--blue);background:rgba(143,231,255,.055);border-radius:12px;color:var(--muted);font-size:12px;line-height:1.5}.salary-pill-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.salary-pill{border:1px solid rgba(143,231,255,.18);background:rgba(143,231,255,.055);border-radius:999px;padding:8px 10px;color:var(--muted);font-size:12px}@media(max-width:940px){.salary-shell{grid-template-columns:1fr}}@media(max-width:620px){.salary-grid{grid-template-columns:1fr}}
+
+
+/* Multi-lot average cost calculator */
+.lot-panel{margin-top:22px;padding:22px}.lot-shell{display:grid;grid-template-columns:440px 1fr;gap:18px;align-items:stretch}.lot-summary{border:1px solid rgba(143,231,255,.16);border-radius:24px;padding:20px;background:radial-gradient(circle at 12% 20%,rgba(143,231,255,.12),transparent 34%),linear-gradient(180deg,rgba(255,255,255,.052),rgba(255,255,255,.022))}.lot-main{margin-top:16px;color:var(--blue);font-size:clamp(34px,6vw,58px);font-weight:900;line-height:1;text-shadow:0 0 18px rgba(143,231,255,.34)}.lot-sub{margin-top:10px;color:var(--muted);font-size:14px;line-height:1.45}.lot-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}.lot-tile{border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:14px;background:rgba(255,255,255,.035)}.lot-tile span{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:1px;font-weight:800}.lot-tile b{display:block;margin-top:8px;color:white;font-size:22px}.lot-table-wrap{margin-top:18px;overflow:auto;border:1px solid rgba(143,231,255,.14);border-radius:18px;background:rgba(8,13,18,.42);max-height:420px}.lot-table{width:100%;border-collapse:collapse;min-width:720px}.lot-table th,.lot-table td{padding:11px 12px;border-bottom:1px solid rgba(255,255,255,.06);text-align:right;white-space:nowrap}.lot-table th:first-child,.lot-table td:first-child{text-align:left}.lot-table th{position:sticky;top:0;background:rgba(8,13,18,.94);color:var(--blue);font-size:12px;text-transform:uppercase;letter-spacing:1px;z-index:2}.lot-table td{color:var(--muted);font-size:13px}.lot-positive{color:var(--green)!important;font-weight:900}.lot-negative{color:var(--red)!important;font-weight:900}.lot-note{margin-top:14px;padding:12px 14px;border-left:3px solid var(--blue);background:rgba(143,231,255,.055);border-radius:12px;color:var(--muted);font-size:12px;line-height:1.5}.lot-mini-title{margin-top:16px;margin-bottom:8px;color:var(--blue);font-size:12px;text-transform:uppercase;letter-spacing:1px;font-weight:900}.lot-row-card{border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:14px;background:rgba(255,255,255,.035);margin-bottom:12px}@media(max-width:940px){.lot-shell{grid-template-columns:1fr}}@media(max-width:620px){.lot-grid{grid-template-columns:1fr}}
+
+
+/* Stock price percentage-change calculator */
+.price-change-panel{margin-top:22px;padding:22px}
+.price-change-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.price-change-results{padding:22px;border:1px solid rgba(143,231,255,.18);border-radius:22px;background:radial-gradient(circle at 0% 0%,rgba(143,231,255,.1),transparent 42%),rgba(255,255,255,.03)}
+.price-change-percent{font-size:clamp(36px,5vw,60px);font-weight:900;line-height:1.1;margin:16px 0 8px;color:var(--green)}
+.price-change-percent.is-down{color:var(--red)}
+.price-change-percent.is-flat{color:var(--blue)}
+.price-change-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.price-change-stat{padding:14px;border-radius:14px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.07)}
+.price-change-stat small{display:block;color:var(--muted);font-size:12px;margin-bottom:6px}
+.price-change-stat strong{font-size:21px;color:white;overflow-wrap:anywhere}
+.price-change-desc{color:var(--muted);font-size:14px;line-height:1.55}
+.price-change-note{margin-top:16px;color:var(--muted);font-size:12px;line-height:1.6}
+@media(max-width:800px){.price-change-layout{grid-template-columns:1fr}}
+@media(max-width:440px){.price-change-details{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -831,7 +856,9 @@ input[type=number]{
   <a href="#property-tax-calculator">Property Tax Calculator</a>
   <a href="#same-profit-calculator">Same Profit Calculator</a>
   
-  <a href="#recovery-calculator">Recovery Calculator</a>
+  <a href="#lot-average-calculator">Average Cost Calculator</a>
+  <a href="#salary-calculator">Salary Calculator</a>
+  <a href="#price-change-calculator">Price Change %</a>
 </nav>
 <div class="app">
   <section class="hero" id="stock-profit-studio">
@@ -1346,68 +1373,204 @@ input[type=number]{
     </div>
   </section>
 
-  <section class="panel recovery-panel" id="recovery-calculator">
-    <h2 class="panel-title">Average Cost & Break-Even Recovery Calculator</h2>
-    <div class="recovery-shell">
+  <section class="panel lot-panel" id="lot-average-calculator">
+    <h2 class="panel-title">Average Cost / Multiple Purchases Calculator</h2>
+    <div class="lot-shell">
       <div>
-        <div class="calc-badge">Original purchase</div>
-        <label>Original Investment Amount (USD)</label>
-        <div class="input-wrap"><input id="recOriginalInvestment" type="number" value="100000" step="1000" oninput="calcRecovery()"></div>
+        <div class="calc-badge">Purchase lots</div>
 
-        <label>Original Buy Price Per Share</label>
-        <div class="input-wrap"><input id="recOriginalBuy" type="number" value="695" step="1" oninput="calcRecovery()"></div>
-
-        <div class="calc-badge" style="margin-top:18px;">Second purchase after drop</div>
-        <div class="row2">
-          <div>
-            <label>Additional Investment (USD)</label>
-            <div class="input-wrap"><input id="recAdditionalInvestment" type="number" value="15000" step="1000" oninput="calcRecovery()"></div>
-          </div>
-          <div>
-            <label>Additional Buy Price</label>
-            <div class="input-wrap"><input id="recAdditionalBuy" type="number" value="690" step="1" oninput="calcRecovery()"></div>
+        <div class="lot-row-card">
+          <div class="lot-mini-title">Lot 1</div>
+          <div class="row2">
+            <div><label>Amount Invested</label><div class="input-wrap"><input id="lot1Amount" type="number" value="389" step="1" oninput="calcLots()"></div></div>
+            <div><label>Buy Price Per Share</label><div class="input-wrap"><input id="lot1Price" type="number" value="132" step="0.01" oninput="calcLots()"></div></div>
           </div>
         </div>
 
-        <div class="calc-badge" style="margin-top:18px;">Profit table</div>
-        <div class="row2">
-          <div>
-            <label>Future Price From</label>
-            <div class="input-wrap"><input id="recFutureFrom" type="number" value="697" step="1" oninput="calcRecovery()"></div>
-          </div>
-          <div>
-            <label>Future Price To</label>
-            <div class="input-wrap"><input id="recFutureTo" type="number" value="705" step="1" oninput="calcRecovery()"></div>
+        <div class="lot-row-card">
+          <div class="lot-mini-title">Lot 2</div>
+          <div class="row2">
+            <div><label>Amount Invested</label><div class="input-wrap"><input id="lot2Amount" type="number" value="397" step="1" oninput="calcLots()"></div></div>
+            <div><label>Buy Price Per Share</label><div class="input-wrap"><input id="lot2Price" type="number" value="69.66" step="0.01" oninput="calcLots()"></div></div>
           </div>
         </div>
 
-        <label>Price Step</label>
-        <div class="input-wrap"><input id="recFutureStep" type="number" value="1" step="1" oninput="calcRecovery()"></div>
+        <div class="lot-row-card">
+          <div class="lot-mini-title">Optional Lot 3</div>
+          <div class="row2">
+            <div><label>Amount Invested</label><div class="input-wrap"><input id="lot3Amount" type="number" value="0" step="1" oninput="calcLots()"></div></div>
+            <div><label>Buy Price Per Share</label><div class="input-wrap"><input id="lot3Price" type="number" value="0" step="0.01" oninput="calcLots()"></div></div>
+          </div>
+        </div>
 
-        <button class="calculate" type="button" onclick="calcRecovery()">CALCULATE BREAK-EVEN & RETURNS</button>
-        <div class="recovery-note">This calculator shows your new average cost after the second purchase, the price needed to reach $0 profit/loss, and your profit/return at future prices like $697, $698, $699, etc.</div>
+        <div class="calc-badge" style="margin-top:18px;">Current / future price</div>
+        <div class="row2">
+          <div><label>Current Stock Price</label><div class="input-wrap"><input id="lotCurrentPrice" type="number" value="69.72" step="0.01" oninput="calcLots()"></div></div>
+          <div><label>Table Step</label><div class="input-wrap"><input id="lotTableStep" type="number" value="1" step="0.01" oninput="calcLots()"></div></div>
+        </div>
+        <div class="row2">
+          <div><label>Future Price From</label><div class="input-wrap"><input id="lotFutureFrom" type="number" value="70" step="0.01" oninput="calcLots()"></div></div>
+          <div><label>Future Price To</label><div class="input-wrap"><input id="lotFutureTo" type="number" value="100" step="0.01" oninput="calcLots()"></div></div>
+        </div>
+
+        <button class="calculate" type="button" onclick="calcLots()">CALCULATE AVERAGE COST</button>
+        <div class="lot-note">Correct formula: total money invested ÷ total shares. In your RKLB example: $389 at $132 plus $397 at $69.66 gives about 8.646267 shares and an average cost of about $90.91.</div>
       </div>
 
-      <div class="recovery-summary">
-        <div class="calc-badge">Break-even stock price</div>
-        <div class="recovery-main" id="recBreakEvenPrice">$0</div>
-        <div class="recovery-sub" id="recSummaryText">This is the stock price needed to be at $0 profit/loss after your second purchase.</div>
-
-        <div class="recovery-grid">
-          <div class="recovery-tile"><span>Original Shares</span><b id="recOriginalShares">0</b></div>
-          <div class="recovery-tile"><span>Additional Shares</span><b id="recAdditionalShares">0</b></div>
-          <div class="recovery-tile"><span>Total Shares</span><b id="recTotalShares">0</b></div>
-          <div class="recovery-tile"><span>Total Invested</span><b id="recTotalInvested">$0</b></div>
-          <div class="recovery-tile"><span id="recDropLossLabel">Loss at Add Buy Price</span><b id="recDropLoss">$0</b></div>
-          <div class="recovery-tile"><span>New Average Cost</span><b id="recAverageCost">$0</b></div>
+      <div class="lot-summary">
+        <div class="calc-badge">True break-even / average cost</div>
+        <div class="lot-main" id="lotAverageCost">$0</div>
+        <div class="lot-sub" id="lotSummaryText">Average cost is the price where your total profit/loss becomes $0.</div>
+        <div class="lot-grid">
+          <div class="lot-tile"><span>Total Invested</span><b id="lotTotalInvested">$0</b></div>
+          <div class="lot-tile"><span>Total Shares</span><b id="lotTotalShares">0</b></div>
+          <div class="lot-tile"><span>Current Value</span><b id="lotCurrentValue">$0</b></div>
+          <div class="lot-tile"><span>Current Return</span><b id="lotCurrentReturn">$0</b></div>
+          <div class="lot-tile"><span>Current Return %</span><b id="lotCurrentReturnPct">0%</b></div>
+          <div class="lot-tile"><span>Price Needed for $0</span><b id="lotBreakEven">$0</b></div>
         </div>
-
-        <div class="recovery-table-wrap">
-          <table class="recovery-table">
+        <div class="lot-table-wrap">
+          <table class="lot-table">
             <thead><tr><th>Future Price</th><th>Portfolio Value</th><th>Profit / Loss</th><th>Return</th></tr></thead>
-            <tbody id="recProfitTable"></tbody>
+            <tbody id="lotProfitTable"></tbody>
           </table>
         </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="panel salary-panel" id="salary-calculator">
+    <h2 class="panel-title">Salary / Take-Home Pay Calculator by State</h2>
+    <div class="salary-shell">
+      <div>
+        <div class="calc-badge">Income input</div>
+        <label>Gross Yearly Salary (USD)</label>
+        <div class="input-wrap"><input id="salaryYearly" type="number" value="100000" step="1000" oninput="calcSalary()"></div>
+        <div class="row2">
+          <div><label>Hours Per Week</label><div class="input-wrap"><input id="salaryHoursWeek" type="number" value="40" step="1" oninput="calcSalary()"></div></div>
+          <div><label>Work Days Per Week</label><div class="input-wrap"><input id="salaryDaysWeek" type="number" value="5" step="1" oninput="calcSalary()"></div></div>
+        </div>
+        <label>Select State</label>
+        <select id="salaryState" onchange="calcSalary()">
+          <option value="Alabama">Alabama</option>
+          <option value="Alaska">Alaska</option>
+          <option value="Arizona">Arizona</option>
+          <option value="Arkansas">Arkansas</option>
+          <option value="California">California</option>
+          <option value="Colorado">Colorado</option>
+          <option value="Connecticut">Connecticut</option>
+          <option value="Delaware">Delaware</option>
+          <option value="Florida">Florida</option>
+          <option value="Georgia">Georgia</option>
+          <option value="Hawaii" selected>Hawaii</option>
+          <option value="Idaho">Idaho</option>
+          <option value="Illinois">Illinois</option>
+          <option value="Indiana">Indiana</option>
+          <option value="Iowa">Iowa</option>
+          <option value="Kansas">Kansas</option>
+          <option value="Kentucky">Kentucky</option>
+          <option value="Louisiana">Louisiana</option>
+          <option value="Maine">Maine</option>
+          <option value="Maryland">Maryland</option>
+          <option value="Massachusetts">Massachusetts</option>
+          <option value="Michigan">Michigan</option>
+          <option value="Minnesota">Minnesota</option>
+          <option value="Mississippi">Mississippi</option>
+          <option value="Missouri">Missouri</option>
+          <option value="Montana">Montana</option>
+          <option value="Nebraska">Nebraska</option>
+          <option value="Nevada">Nevada</option>
+          <option value="New Hampshire">New Hampshire</option>
+          <option value="New Jersey">New Jersey</option>
+          <option value="New Mexico">New Mexico</option>
+          <option value="New York">New York</option>
+          <option value="North Carolina">North Carolina</option>
+          <option value="North Dakota">North Dakota</option>
+          <option value="Ohio">Ohio</option>
+          <option value="Oklahoma">Oklahoma</option>
+          <option value="Oregon">Oregon</option>
+          <option value="Pennsylvania">Pennsylvania</option>
+          <option value="Rhode Island">Rhode Island</option>
+          <option value="South Carolina">South Carolina</option>
+          <option value="South Dakota">South Dakota</option>
+          <option value="Tennessee">Tennessee</option>
+          <option value="Texas">Texas</option>
+          <option value="Utah">Utah</option>
+          <option value="Vermont">Vermont</option>
+          <option value="Virginia">Virginia</option>
+          <option value="Washington">Washington</option>
+          <option value="West Virginia">West Virginia</option>
+          <option value="Wisconsin">Wisconsin</option>
+          <option value="Wyoming">Wyoming</option>
+        </select>
+        <div class="calc-badge" style="margin-top:18px;">Taxes and expenses</div>
+        <div class="row2">
+          <div><label>Federal Effective Tax Rate (%)</label><div class="input-wrap"><input id="salaryFederalRate" type="number" value="12" step="0.1" oninput="calcSalary()"></div></div>
+          <div><label>Social Security + Medicare (%)</label><div class="input-wrap"><input id="salaryFicaRate" type="number" value="7.65" step="0.01" oninput="calcSalary()"></div></div>
+        </div>
+        <div class="row2">
+          <div><label>Medical Insurance Per Month</label><div class="input-wrap"><input id="salaryMedicalMonthly" type="number" value="250" step="10" oninput="calcSalary()"></div></div>
+          <div><label>Other Monthly Deductions</label><div class="input-wrap"><input id="salaryOtherMonthly" type="number" value="0" step="10" oninput="calcSalary()"></div></div>
+        </div>
+        <button class="calculate" type="button" onclick="calcSalary()">CALCULATE TAKE-HOME PAY</button>
+        <div class="salary-note">Estimate only. Federal tax is entered as an effective rate. Social Security + Medicare is included. Medical insurance and other deductions are subtracted monthly. Real paychecks can differ because of filing status, retirement contributions, local taxes, deductions, and employer payroll rules.</div>
+      </div>
+      <div class="salary-summary">
+        <div class="calc-badge">Estimated money in hand</div>
+        <div class="salary-main" id="salaryNetYearly">$0</div>
+        <div class="salary-sub" id="salarySummaryText">Estimated yearly take-home pay after taxes and selected expenses.</div>
+        <div class="salary-grid">
+          <div class="salary-tile"><span>Gross Monthly</span><b id="salaryGrossMonthly">$0</b></div>
+          <div class="salary-tile"><span>Net Monthly</span><b id="salaryNetMonthly">$0</b></div>
+          <div class="salary-tile"><span>Net Weekly</span><b id="salaryNetWeekly">$0</b></div>
+          <div class="salary-tile"><span>Net Day</span><b id="salaryNetDaily">$0</b></div>
+          <div class="salary-tile"><span>Net Hour</span><b id="salaryNetHourly">$0</b></div>
+          <div class="salary-tile"><span>Total Yearly Deductions</span><b id="salaryTotalDeductions">$0</b></div>
+        </div>
+        <div class="salary-pill-row">
+          <div class="salary-pill" id="salaryFederalOut">Federal: $0</div>
+          <div class="salary-pill" id="salaryFicaOut">Social/Medicare: $0</div>
+          <div class="salary-pill" id="salaryStateOut">State: $0</div>
+          <div class="salary-pill" id="salaryExpensesOut">Expenses: $0</div>
+        </div>
+        <div class="salary-table-wrap">
+          <table class="salary-table">
+            <thead><tr><th>State</th><th>State Rate</th><th>Net Yearly</th><th>Net Monthly</th><th>Net Weekly</th><th>Net Day</th><th>Net Hour</th></tr></thead>
+            <tbody id="salaryAllStatesTable"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="panel price-change-panel" id="price-change-calculator">
+    <h2 class="panel-title">Stock Price Change Calculator</h2>
+    <div class="price-change-layout">
+      <div>
+        <div class="calc-badge">Price movement analysis</div>
+        <label for="changeStartPrice">Starting Price Per Share ($)</label>
+        <div class="input-wrap"><input id="changeStartPrice" type="number" min="0.000001" step="any" value="10" inputmode="decimal"></div>
+        <label for="changeEndPrice">New Price Per Share ($)</label>
+        <div class="input-wrap"><input id="changeEndPrice" type="number" min="0" step="any" value="9" inputmode="decimal"></div>
+        <label for="changeInvestment">Investment Amount ($) — optional</label>
+        <div class="input-wrap"><input id="changeInvestment" type="number" min="0" step="any" value="1000" inputmode="decimal"></div>
+        <button class="calculate" type="button" onclick="calculatePriceChange()">CALCULATE PRICE CHANGE</button>
+        <div class="price-change-note">Change % = (new price − starting price) ÷ starting price × 100. Enter any valid nonnegative new price; your starting price must be greater than zero. Investment profit/loss assumes fractional shares, with no fees, taxes, or spread.</div>
+      </div>
+      <div class="price-change-results" aria-live="polite">
+        <div class="calc-badge" id="changeDirection">Price decreased</div>
+        <div class="price-change-percent is-down" id="changePercent">−10.00%</div>
+        <div class="price-change-desc" id="changeExplanation">From $10.00 to $9.00: a 10.00% decrease.</div>
+        <div class="price-change-details">
+          <div class="price-change-stat"><small>Dollar change / share</small><strong id="changeDollar">−$1.00</strong></div>
+          <div class="price-change-stat"><small>Investment gain / loss</small><strong id="changeProfit">−$100.00</strong></div>
+          <div class="price-change-stat"><small>Estimated shares</small><strong id="changeShares">100</strong></div>
+          <div class="price-change-stat"><small>New investment value</small><strong id="changeNewValue">$900.00</strong></div>
+        </div>
+        <div class="price-change-note" id="changeFeedback"></div>
       </div>
     </div>
   </section>
@@ -1729,48 +1892,113 @@ calcInterest();
 calcPropertyTax();
 calcSameProfit();
 
-function calcRecovery(){
-  const originalInvestment=parseFloat(document.getElementById("recOriginalInvestment")?.value||0);
-  const originalBuy=parseFloat(document.getElementById("recOriginalBuy")?.value||0);
-  const additionalInvestment=parseFloat(document.getElementById("recAdditionalInvestment")?.value||0);
-  const additionalBuy=parseFloat(document.getElementById("recAdditionalBuy")?.value||0);
-  const futureFrom=parseFloat(document.getElementById("recFutureFrom")?.value||0);
-  const futureTo=parseFloat(document.getElementById("recFutureTo")?.value||0);
-  const futureStep=parseFloat(document.getElementById("recFutureStep")?.value||1);
-  if(originalInvestment<=0||originalBuy<=0||additionalInvestment<0||additionalBuy<=0||futureStep<=0){return;}
-  const originalShares=originalInvestment/originalBuy;
-  const additionalShares=additionalInvestment/additionalBuy;
-  const totalShares=originalShares+additionalShares;
-  const totalInvested=originalInvestment+additionalInvestment;
-  const breakEvenPrice=totalInvested/totalShares;
-  const lossAtSecondBuyPrice=(originalShares*additionalBuy)-originalInvestment;
-  document.getElementById("recBreakEvenPrice").textContent=money(breakEvenPrice);
-  document.getElementById("recSummaryText").textContent="After adding "+money(additionalInvestment)+" at "+money(additionalBuy)+", your break-even price becomes "+money(breakEvenPrice)+".";
-  document.getElementById("recOriginalShares").textContent=originalShares.toLocaleString(undefined,{maximumFractionDigits:4});
-  document.getElementById("recAdditionalShares").textContent=additionalShares.toLocaleString(undefined,{maximumFractionDigits:4});
-  document.getElementById("recTotalShares").textContent=totalShares.toLocaleString(undefined,{maximumFractionDigits:4});
-  document.getElementById("recTotalInvested").textContent=money(totalInvested);
-  document.getElementById("recDropLoss").textContent=money(lossAtSecondBuyPrice);
-  document.getElementById("recDropLossLabel").textContent="Loss at " + money(additionalBuy) + " Drop";
-  document.getElementById("recAverageCost").textContent=money(breakEvenPrice);
-  const table=document.getElementById("recProfitTable");
-  table.innerHTML="";
-  const start=Math.min(futureFrom,futureTo);
-  const end=Math.max(futureFrom,futureTo);
-  let rows=0;
-  for(let price=start; price<=end+0.000001 && rows<80; price+=futureStep){
-    const value=totalShares*price;
-    const profit=value-totalInvested;
-    const ret=(profit/totalInvested)*100;
-    const cls=profit>=0?"recovery-positive":"recovery-negative";
-    const tr=document.createElement("tr");
-    tr.innerHTML="<td>"+money(price)+"</td><td>"+money(value)+"</td><td class='"+cls+"'>"+money(profit)+"</td><td class='"+cls+"'>"+ret.toFixed(2)+"%</td>";
-    table.appendChild(tr);
-    rows++;
+
+
+const stateIncomeTaxRates={"Alabama":4.0,"Alaska":0,"Arizona":2.5,"Arkansas":3.9,"California":6.0,"Colorado":4.4,"Connecticut":5.0,"Delaware":5.0,"Florida":0,"Georgia":4.5,"Hawaii":6.5,"Idaho":5.8,"Illinois":4.95,"Indiana":3.05,"Iowa":4.4,"Kansas":4.8,"Kentucky":4.0,"Louisiana":3.0,"Maine":5.8,"Maryland":5.0,"Massachusetts":5.0,"Michigan":4.25,"Minnesota":6.8,"Mississippi":4.0,"Missouri":4.3,"Montana":5.0,"Nebraska":5.2,"Nevada":0,"New Hampshire":0,"New Jersey":5.5,"New Mexico":4.5,"New York":6.0,"North Carolina":4.5,"North Dakota":2.0,"Ohio":3.5,"Oklahoma":4.0,"Oregon":7.5,"Pennsylvania":3.07,"Rhode Island":4.5,"South Carolina":5.5,"South Dakota":0,"Tennessee":0,"Texas":0,"Utah":4.65,"Vermont":5.5,"Virginia":5.0,"Washington":0,"West Virginia":4.5,"Wisconsin":5.3,"Wyoming":0};
+function calcSalaryForState(st){
+  const gross=parseFloat(document.getElementById("salaryYearly")?.value||0), hours=parseFloat(document.getElementById("salaryHoursWeek")?.value||40), days=parseFloat(document.getElementById("salaryDaysWeek")?.value||5);
+  const fed=parseFloat(document.getElementById("salaryFederalRate")?.value||0)/100, ficaR=parseFloat(document.getElementById("salaryFicaRate")?.value||0)/100;
+  const med=parseFloat(document.getElementById("salaryMedicalMonthly")?.value||0), other=parseFloat(document.getElementById("salaryOtherMonthly")?.value||0), stateR=(stateIncomeTaxRates[st]||0)/100;
+  const federal=gross*fed, fica=gross*ficaR, stateTax=gross*stateR, expenses=(med+other)*12, totalDeductions=federal+fica+stateTax+expenses, netYearly=gross-totalDeductions;
+  return {st,gross,hours,days,stateRate:stateR*100,federal,fica,stateTax,expenses,totalDeductions,netYearly,grossMonthly:gross/12,netMonthly:netYearly/12,netWeekly:netYearly/52,netDaily:netYearly/(days*52),netHourly:netYearly/(hours*52)};
+}
+function calcSalary(){
+  if(!document.getElementById("salaryNetYearly")) return;
+  const selected=document.getElementById("salaryState").value, r=calcSalaryForState(selected);
+  document.getElementById("salaryNetYearly").textContent=money(r.netYearly);
+  document.getElementById("salarySummaryText").textContent="Estimated money in hand in "+selected+" after federal tax, Social Security/Medicare, state tax, medical insurance, and other monthly deductions.";
+  document.getElementById("salaryGrossMonthly").textContent=money(r.grossMonthly);
+  document.getElementById("salaryNetMonthly").textContent=money(r.netMonthly);
+  document.getElementById("salaryNetWeekly").textContent=money(r.netWeekly);
+  document.getElementById("salaryNetDaily").textContent=money(r.netDaily);
+  document.getElementById("salaryNetHourly").textContent=money(r.netHourly);
+  document.getElementById("salaryTotalDeductions").textContent=money(r.totalDeductions);
+  document.getElementById("salaryFederalOut").textContent="Federal: "+money(r.federal);
+  document.getElementById("salaryFicaOut").textContent="Social/Medicare: "+money(r.fica);
+  document.getElementById("salaryStateOut").textContent="State: "+money(r.stateTax);
+  document.getElementById("salaryExpensesOut").textContent="Expenses: "+money(r.expenses);
+  const table=document.getElementById("salaryAllStatesTable"); table.innerHTML="";
+  Object.keys(stateIncomeTaxRates).sort().forEach(st=>{const x=calcSalaryForState(st); const tr=document.createElement("tr"); if(st===selected)tr.style.background="rgba(143,231,255,.07)"; tr.innerHTML="<td>"+st+"</td><td>"+x.stateRate.toFixed(2)+"%</td><td>"+money(x.netYearly)+"</td><td>"+money(x.netMonthly)+"</td><td>"+money(x.netWeekly)+"</td><td>"+money(x.netDaily)+"</td><td>"+money(x.netHourly)+"</td>"; table.appendChild(tr);});
+}
+
+calcSalary();
+
+function calcLots(){
+  if(!document.getElementById("lotAverageCost")) return;
+  const lots=[
+    {amount:parseFloat(document.getElementById("lot1Amount")?.value||0), price:parseFloat(document.getElementById("lot1Price")?.value||0)},
+    {amount:parseFloat(document.getElementById("lot2Amount")?.value||0), price:parseFloat(document.getElementById("lot2Price")?.value||0)},
+    {amount:parseFloat(document.getElementById("lot3Amount")?.value||0), price:parseFloat(document.getElementById("lot3Price")?.value||0)}
+  ];
+  let totalInvested=0,totalShares=0;
+  lots.forEach(l=>{if(l.amount>0&&l.price>0){totalInvested+=l.amount;totalShares+=l.amount/l.price;}});
+  if(totalInvested<=0||totalShares<=0)return;
+  const avgCost=totalInvested/totalShares;
+  const currentPrice=parseFloat(document.getElementById("lotCurrentPrice")?.value||0);
+  const currentValue=totalShares*currentPrice;
+  const currentReturn=currentValue-totalInvested;
+  const currentReturnPct=(currentReturn/totalInvested)*100;
+  document.getElementById("lotAverageCost").textContent=money(avgCost);
+  document.getElementById("lotSummaryText").textContent="You invested "+money(totalInvested)+" and own "+totalShares.toLocaleString(undefined,{maximumFractionDigits:6})+" shares. Your break-even price is "+money(avgCost)+".";
+  document.getElementById("lotTotalInvested").textContent=money(totalInvested);
+  document.getElementById("lotTotalShares").textContent=totalShares.toLocaleString(undefined,{maximumFractionDigits:6});
+  document.getElementById("lotCurrentValue").textContent=money(currentValue);
+  document.getElementById("lotCurrentReturn").textContent=money(currentReturn);
+  document.getElementById("lotCurrentReturn").className=currentReturn>=0?"lot-positive":"lot-negative";
+  document.getElementById("lotCurrentReturnPct").textContent=currentReturnPct.toFixed(2)+"%";
+  document.getElementById("lotCurrentReturnPct").className=currentReturn>=0?"lot-positive":"lot-negative";
+  document.getElementById("lotBreakEven").textContent=money(avgCost);
+  const table=document.getElementById("lotProfitTable"); table.innerHTML="";
+  const from=parseFloat(document.getElementById("lotFutureFrom")?.value||0), to=parseFloat(document.getElementById("lotFutureTo")?.value||0), step=Math.max(parseFloat(document.getElementById("lotTableStep")?.value||1),0.01);
+  let rows=0; for(let price=Math.min(from,to); price<=Math.max(from,to)+0.000001 && rows<100; price+=step){
+    const value=totalShares*price, profit=value-totalInvested, pct=(profit/totalInvested)*100, cls=profit>=0?"lot-positive":"lot-negative";
+    const tr=document.createElement("tr"); tr.innerHTML="<td>"+money(price)+"</td><td>"+money(value)+"</td><td class='"+cls+"'>"+money(profit)+"</td><td class='"+cls+"'>"+pct.toFixed(2)+"%</td>"; table.appendChild(tr); rows++;
   }
 }
 
-calcRecovery();
+calcLots();
+
+function calculatePriceChange(){
+  const start = Number(document.getElementById('changeStartPrice').value);
+  const end = Number(document.getElementById('changeEndPrice').value);
+  const invested = Number(document.getElementById('changeInvestment').value);
+  const percentEl = document.getElementById('changePercent');
+  const directionEl = document.getElementById('changeDirection');
+  const feedbackEl = document.getElementById('changeFeedback');
+  const isValid = Number.isFinite(start) && Number.isFinite(end) && Number.isFinite(invested) && start > 0 && end >= 0 && invested >= 0;
+  if (!isValid){
+    directionEl.textContent='Check entered values';
+    percentEl.textContent='—';
+    percentEl.className='price-change-percent is-flat';
+    document.getElementById('changeExplanation').textContent='Please enter a starting price greater than $0, a nonnegative new price, and a nonnegative investment amount.';
+    ['changeDollar','changeProfit','changeShares','changeNewValue'].forEach(id=>document.getElementById(id).textContent='—');
+    feedbackEl.textContent='';
+    return;
+  }
+  const delta=end-start;
+  const percentage=(delta/start)*100;
+  const shares=invested/start;
+  const profit=shares*delta;
+  const newValue=shares*end;
+  const fmt=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+  const signedCurrency=n=>(n>0?'+':n<0?'−':'')+fmt(Math.abs(n));
+  const signedPercent=n=>(n>0?'+':n<0?'−':'')+Math.abs(n).toFixed(2)+'%';
+  const status=delta>0?'Price increased':delta<0?'Price decreased':'Price unchanged';
+  directionEl.textContent=status;
+  percentEl.textContent=signedPercent(percentage);
+  percentEl.className='price-change-percent '+(delta<0?'is-down':delta===0?'is-flat':'');
+  document.getElementById('changeExplanation').textContent='From '+fmt(start)+' to '+fmt(end)+': '+Math.abs(percentage).toFixed(2)+'% '+(delta<0?'decrease':delta>0?'increase':'change')+'.';
+  document.getElementById('changeDollar').textContent=signedCurrency(delta);
+  document.getElementById('changeProfit').textContent=signedCurrency(profit);
+  document.getElementById('changeShares').textContent=shares.toLocaleString('en-US',{maximumFractionDigits:6});
+  document.getElementById('changeNewValue').textContent=fmt(newValue);
+  feedbackEl.textContent='A '+Math.abs(delta).toLocaleString('en-US',{maximumFractionDigits:6})+' dollar price move equals '+Math.abs(percentage).toFixed(2)+'% of the starting share price.';
+}
+['changeStartPrice','changeEndPrice','changeInvestment'].forEach(id=>{
+  document.getElementById(id).addEventListener('input',calculatePriceChange);
+});
+calculatePriceChange();
+
 </script>
 </body>
 </html>
